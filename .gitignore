@@ -1,0 +1,17 @@
+# Gradle / build output
+.gradle/
+build/
+app/build/
+.kotlin/
+# Machine specific
+local.properties
+.idea/
+*.iml
+.DS_Store
+# Private or generated files
+google-services.json
+*.jks
+*.keystore
+*.apk
+*.aab
+captures/
